@@ -37,6 +37,7 @@ namespace PP2
             tabControl1 = new TabControl();
             tabPage1 = new TabPage();
             page1 = new Panel();
+            txtStudentNameLabel = new Label();
             pictureBox1 = new PictureBox();
             txtInitialFacultyDateLabel = new Label();
             txtInitialFacultyNameLabel = new Label();
@@ -50,7 +51,6 @@ namespace PP2
             txtFacultyNameLabel = new Label();
             txtStudentEmailLabel = new Label();
             txtStudentIDLabel = new Label();
-            txtStudentNameLabel = new Label();
             osaLabel = new Label();
             txtOSA = new TextBox();
             university = new Label();
@@ -79,6 +79,12 @@ namespace PP2
             page1Footer = new Label();
             tabPage2 = new TabPage();
             page2 = new Panel();
+            txtFollowupFacultyDateLabel = new Label();
+            txtFollowupFacultyNameLabel = new Label();
+            txtFollowupFacultySignatureLabel = new Label();
+            txtStudentSignatureLabel = new Label();
+            txtStudentDateLabel = new Label();
+            stepTwo = new Label();
             studentInstructions = new Label();
             txtAcknowledgedStudentLabel = new Label();
             txtAcknowledgedStudent = new TextBox();
@@ -90,23 +96,28 @@ namespace PP2
             studentCommentsNote = new Label();
             txtMyTRUEmailLabel = new Label();
             txtMyTRUEmail = new TextBox();
-            txtStudentSignatureLabel = new Label();
+            label1 = new Label();
             txtStudentSignature = new TextBox();
-            txtStudentDateLabel = new Label();
             txtStudentDate = new TextBox();
             emailNote = new Label();
             stepThree = new Label();
             facultyFollowup = new Label();
-            txtFollowupFacultySignatureLabel = new Label();
             txtFollowupFacultySignature = new TextBox();
-            txtFollowupFacultyNameLabel = new Label();
             txtFollowupFacultyName = new TextBox();
-            txtFollowupFacultyDateLabel = new Label();
             txtFollowupFacultyDate = new TextBox();
             page2FormCode = new Label();
             page2Footer = new Label();
             tabPage3 = new TabPage();
             page3 = new Panel();
+            txtDeanCommentsLabel = new Label();
+            txtDeanExplanationLabel = new Label();
+            label4 = new Label();
+            txtChairDateLabel = new Label();
+            label3 = new Label();
+            txtChairNameLabel = new Label();
+            label2 = new Label();
+            txtChairSignatureLabel = new Label();
+            txtChairCommentsLabel = new Label();
             stepFour = new Label();
             chairInstructions = new Label();
             grpChairAgreement = new Panel();
@@ -115,13 +126,12 @@ namespace PP2
             grpChairAgreementNo = new RadioButton();
             txtChairExplanationLabel = new Label();
             txtChairExplanation = new TextBox();
-            txtChairCommentsLabel = new Label();
             txtChairComments = new TextBox();
-            txtChairSignatureLabel = new Label();
+            textBox4 = new TextBox();
             txtChairSignature = new TextBox();
-            txtChairNameLabel = new Label();
+            textBox3 = new TextBox();
             txtChairName = new TextBox();
-            txtChairDateLabel = new Label();
+            textBox2 = new TextBox();
             txtChairDate = new TextBox();
             stepFive = new Label();
             deanInstructions = new Label();
@@ -129,9 +139,7 @@ namespace PP2
             grpDeanAgreementQuestion = new Label();
             grpDeanAgreementYes = new RadioButton();
             grpDeanAgreementNo = new RadioButton();
-            txtDeanExplanationLabel = new Label();
             txtDeanExplanation = new TextBox();
-            txtDeanCommentsLabel = new Label();
             txtDeanComments = new TextBox();
             page3FormCode = new Label();
             page3Footer = new Label();
@@ -147,15 +155,6 @@ namespace PP2
             txtStudentComments = new TextBox();
             page5FormCode = new Label();
             page5Footer = new Label();
-            stepTwo = new Label();
-            textBox1 = new TextBox();
-            label1 = new Label();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            textBox4 = new TextBox();
-            label2 = new Label();
-            label3 = new Label();
-            label4 = new Label();
             policyTitle = new Label();
             toolbar.SuspendLayout();
             tabControl1.SuspendLayout();
@@ -179,7 +178,7 @@ namespace PP2
             // 
             policyTitle.Font = new Font("Segoe UI", 10F);
             policyTitle.ForeColor = Color.FromArgb(30, 35, 40);
-            policyTitle.Location = new Point(15, 63);
+            policyTitle.Location = new Point(15, 74);
             policyTitle.Name = "policyTitle";
             policyTitle.Size = new Size(400, 22);
             policyTitle.TabIndex = 4;
@@ -363,6 +362,7 @@ namespace PP2
             // 
             page1.BackColor = Color.White;
             page1.BorderStyle = BorderStyle.FixedSingle;
+            page1.Controls.Add(txtStudentNameLabel);
             page1.Controls.Add(pictureBox1);
             page1.Controls.Add(txtInitialFacultyDateLabel);
             page1.Controls.Add(txtInitialFacultyNameLabel);
@@ -376,7 +376,6 @@ namespace PP2
             page1.Controls.Add(txtFacultyNameLabel);
             page1.Controls.Add(txtStudentEmailLabel);
             page1.Controls.Add(txtStudentIDLabel);
-            page1.Controls.Add(txtStudentNameLabel);
             page1.Controls.Add(osaLabel);
             page1.Controls.Add(txtOSA);
             page1.Controls.Add(university);
@@ -409,6 +408,16 @@ namespace PP2
             page1.Size = new Size(980, 1200);
             page1.TabIndex = 0;
             // 
+            // txtStudentNameLabel
+            // 
+            txtStudentNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtStudentNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtStudentNameLabel.Location = new Point(34, 418);
+            txtStudentNameLabel.Name = "txtStudentNameLabel";
+            txtStudentNameLabel.Size = new Size(107, 21);
+            txtStudentNameLabel.TabIndex = 9;
+            txtStudentNameLabel.Text = "Student Name";
+            // 
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.TRULOGO;
@@ -423,7 +432,7 @@ namespace PP2
             // 
             txtInitialFacultyDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtInitialFacultyDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtInitialFacultyDateLabel.Location = new Point(679, 1060);
+            txtInitialFacultyDateLabel.Location = new Point(666, 1051);
             txtInitialFacultyDateLabel.Name = "txtInitialFacultyDateLabel";
             txtInitialFacultyDateLabel.Size = new Size(135, 19);
             txtInitialFacultyDateLabel.TabIndex = 40;
@@ -433,7 +442,7 @@ namespace PP2
             // 
             txtInitialFacultyNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtInitialFacultyNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtInitialFacultyNameLabel.Location = new Point(394, 1060);
+            txtInitialFacultyNameLabel.Location = new Point(382, 1051);
             txtInitialFacultyNameLabel.Name = "txtInitialFacultyNameLabel";
             txtInitialFacultyNameLabel.Size = new Size(158, 21);
             txtInitialFacultyNameLabel.TabIndex = 38;
@@ -443,9 +452,9 @@ namespace PP2
             // 
             txtInitialFacultySignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtInitialFacultySignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtInitialFacultySignatureLabel.Location = new Point(39, 1061);
+            txtInitialFacultySignatureLabel.Location = new Point(34, 1051);
             txtInitialFacultySignatureLabel.Name = "txtInitialFacultySignatureLabel";
-            txtInitialFacultySignatureLabel.Size = new Size(179, 21);
+            txtInitialFacultySignatureLabel.Size = new Size(172, 19);
             txtInitialFacultySignatureLabel.TabIndex = 36;
             txtInitialFacultySignatureLabel.Text = "Signature of Faculty Member";
             // 
@@ -453,7 +462,7 @@ namespace PP2
             // 
             txtViolationLabel.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtViolationLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtViolationLabel.Location = new Point(40, 624);
+            txtViolationLabel.Location = new Point(34, 613);
             txtViolationLabel.Name = "txtViolationLabel";
             txtViolationLabel.Size = new Size(761, 31);
             txtViolationLabel.TabIndex = 29;
@@ -485,7 +494,7 @@ namespace PP2
             txtCourseNumberLabel.ForeColor = Color.FromArgb(30, 35, 40);
             txtCourseNumberLabel.Location = new Point(825, 484);
             txtCourseNumberLabel.Name = "txtCourseNumberLabel";
-            txtCourseNumberLabel.Size = new Size(96, 21);
+            txtCourseNumberLabel.Size = new Size(96, 13);
             txtCourseNumberLabel.TabIndex = 21;
             txtCourseNumberLabel.Text = "Course Number";
             // 
@@ -493,9 +502,9 @@ namespace PP2
             // 
             txtCourseNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtCourseNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtCourseNameLabel.Location = new Point(629, 485);
+            txtCourseNameLabel.Location = new Point(619, 484);
             txtCourseNameLabel.Name = "txtCourseNameLabel";
-            txtCourseNameLabel.Size = new Size(150, 21);
+            txtCourseNameLabel.Size = new Size(150, 12);
             txtCourseNameLabel.TabIndex = 19;
             txtCourseNameLabel.Text = "Course Name";
             // 
@@ -503,9 +512,9 @@ namespace PP2
             // 
             txtCaseDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtCaseDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtCaseDateLabel.Location = new Point(385, 485);
+            txtCaseDateLabel.Location = new Point(376, 484);
             txtCaseDateLabel.Name = "txtCaseDateLabel";
-            txtCaseDateLabel.Size = new Size(115, 21);
+            txtCaseDateLabel.Size = new Size(115, 12);
             txtCaseDateLabel.TabIndex = 17;
             txtCaseDateLabel.Text = "Date (yyyy-mm-dd)";
             // 
@@ -515,7 +524,7 @@ namespace PP2
             txtFacultyNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
             txtFacultyNameLabel.Location = new Point(40, 484);
             txtFacultyNameLabel.Name = "txtFacultyNameLabel";
-            txtFacultyNameLabel.Size = new Size(159, 21);
+            txtFacultyNameLabel.Size = new Size(159, 13);
             txtFacultyNameLabel.TabIndex = 15;
             txtFacultyNameLabel.Text = "Faculty Member Name";
             // 
@@ -523,7 +532,7 @@ namespace PP2
             // 
             txtStudentEmailLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtStudentEmailLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtStudentEmailLabel.Location = new Point(629, 422);
+            txtStudentEmailLabel.Location = new Point(622, 415);
             txtStudentEmailLabel.Name = "txtStudentEmailLabel";
             txtStudentEmailLabel.Size = new Size(231, 21);
             txtStudentEmailLabel.TabIndex = 13;
@@ -533,35 +542,25 @@ namespace PP2
             // 
             txtStudentIDLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtStudentIDLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtStudentIDLabel.Location = new Point(385, 422);
+            txtStudentIDLabel.Location = new Point(376, 415);
             txtStudentIDLabel.Name = "txtStudentIDLabel";
             txtStudentIDLabel.Size = new Size(103, 21);
             txtStudentIDLabel.TabIndex = 11;
             txtStudentIDLabel.Text = "Student Number";
             // 
-            // txtStudentNameLabel
-            // 
-            txtStudentNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtStudentNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtStudentNameLabel.Location = new Point(45, 422);
-            txtStudentNameLabel.Name = "txtStudentNameLabel";
-            txtStudentNameLabel.Size = new Size(107, 21);
-            txtStudentNameLabel.TabIndex = 9;
-            txtStudentNameLabel.Text = "Student Name";
-            // 
             // osaLabel
             // 
             osaLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             osaLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            osaLabel.Location = new Point(15, 12);
+            osaLabel.Location = new Point(15, 0);
             osaLabel.Name = "osaLabel";
-            osaLabel.Size = new Size(754, 23);
+            osaLabel.Size = new Size(196, 25);
             osaLabel.TabIndex = 0;
             osaLabel.Text = "This space is for OSA use only.";
             // 
             // txtOSA
             // 
-            txtOSA.Location = new Point(15, 12);
+            txtOSA.Location = new Point(15, 14);
             txtOSA.Multiline = true;
             txtOSA.Name = "txtOSA";
             txtOSA.Size = new Size(937, 48);
@@ -592,7 +591,7 @@ namespace PP2
             // 
             caseTitle.Font = new Font("Segoe UI", 15F, FontStyle.Bold);
             caseTitle.ForeColor = Color.FromArgb(30, 35, 40);
-            caseTitle.Location = new Point(15, 85);
+            caseTitle.Location = new Point(15, 96);
             caseTitle.Name = "caseTitle";
             caseTitle.Size = new Size(559, 28);
             caseTitle.TabIndex = 5;
@@ -637,90 +636,90 @@ namespace PP2
             // 
             txtStudentName.BorderStyle = BorderStyle.FixedSingle;
             txtStudentName.Font = new Font("Segoe UI", 10F);
-            txtStudentName.Location = new Point(34, 418);
+            txtStudentName.Location = new Point(34, 439);
             txtStudentName.Multiline = true;
             txtStudentName.Name = "txtStudentName";
-            txtStudentName.Size = new Size(345, 64);
+            txtStudentName.Size = new Size(345, 43);
             txtStudentName.TabIndex = 10;
             // 
             // txtStudentID
             // 
             txtStudentID.BorderStyle = BorderStyle.FixedSingle;
             txtStudentID.Font = new Font("Segoe UI", 10F);
-            txtStudentID.Location = new Point(376, 418);
+            txtStudentID.Location = new Point(376, 439);
             txtStudentID.Multiline = true;
             txtStudentID.Name = "txtStudentID";
-            txtStudentID.Size = new Size(247, 64);
+            txtStudentID.Size = new Size(247, 43);
             txtStudentID.TabIndex = 12;
             // 
             // txtStudentEmail
             // 
             txtStudentEmail.BorderStyle = BorderStyle.FixedSingle;
             txtStudentEmail.Font = new Font("Segoe UI", 10F);
-            txtStudentEmail.Location = new Point(623, 418);
+            txtStudentEmail.Location = new Point(623, 439);
             txtStudentEmail.Multiline = true;
             txtStudentEmail.Name = "txtStudentEmail";
-            txtStudentEmail.Size = new Size(323, 64);
+            txtStudentEmail.Size = new Size(323, 43);
             txtStudentEmail.TabIndex = 14;
             // 
             // txtFacultyName
             // 
             txtFacultyName.BorderStyle = BorderStyle.FixedSingle;
             txtFacultyName.Font = new Font("Segoe UI", 10F);
-            txtFacultyName.Location = new Point(34, 480);
+            txtFacultyName.Location = new Point(34, 500);
             txtFacultyName.Multiline = true;
             txtFacultyName.Name = "txtFacultyName";
-            txtFacultyName.Size = new Size(345, 66);
+            txtFacultyName.Size = new Size(345, 46);
             txtFacultyName.TabIndex = 16;
             // 
             // txtCaseDate
             // 
             txtCaseDate.BorderStyle = BorderStyle.FixedSingle;
             txtCaseDate.Font = new Font("Segoe UI", 10F);
-            txtCaseDate.Location = new Point(376, 480);
+            txtCaseDate.Location = new Point(376, 500);
             txtCaseDate.Multiline = true;
             txtCaseDate.Name = "txtCaseDate";
-            txtCaseDate.Size = new Size(247, 66);
+            txtCaseDate.Size = new Size(247, 46);
             txtCaseDate.TabIndex = 18;
             // 
             // txtCourseName
             // 
             txtCourseName.BorderStyle = BorderStyle.FixedSingle;
             txtCourseName.Font = new Font("Segoe UI", 10F);
-            txtCourseName.Location = new Point(623, 480);
+            txtCourseName.Location = new Point(623, 500);
             txtCourseName.Multiline = true;
             txtCourseName.Name = "txtCourseName";
-            txtCourseName.Size = new Size(196, 67);
+            txtCourseName.Size = new Size(196, 47);
             txtCourseName.TabIndex = 20;
             // 
             // txtCourseNumber
             // 
             txtCourseNumber.BorderStyle = BorderStyle.FixedSingle;
             txtCourseNumber.Font = new Font("Segoe UI", 10F);
-            txtCourseNumber.Location = new Point(815, 480);
+            txtCourseNumber.Location = new Point(815, 500);
             txtCourseNumber.Multiline = true;
             txtCourseNumber.Name = "txtCourseNumber";
-            txtCourseNumber.Size = new Size(131, 66);
+            txtCourseNumber.Size = new Size(131, 46);
             txtCourseNumber.TabIndex = 22;
             // 
             // txtAssignment
             // 
             txtAssignment.BorderStyle = BorderStyle.FixedSingle;
             txtAssignment.Font = new Font("Segoe UI", 10F);
-            txtAssignment.Location = new Point(34, 546);
+            txtAssignment.Location = new Point(34, 572);
             txtAssignment.Multiline = true;
             txtAssignment.Name = "txtAssignment";
-            txtAssignment.Size = new Size(345, 64);
+            txtAssignment.Size = new Size(345, 38);
             txtAssignment.TabIndex = 24;
             // 
             // txtDepartment
             // 
             txtDepartment.BorderStyle = BorderStyle.FixedSingle;
             txtDepartment.Font = new Font("Segoe UI", 10F);
-            txtDepartment.Location = new Point(376, 546);
+            txtDepartment.Location = new Point(376, 572);
             txtDepartment.Multiline = true;
             txtDepartment.Name = "txtDepartment";
-            txtDepartment.Size = new Size(307, 64);
+            txtDepartment.Size = new Size(307, 38);
             txtDepartment.TabIndex = 26;
             // 
             // txtTermIDLabel
@@ -737,10 +736,10 @@ namespace PP2
             // 
             txtTermID.BorderStyle = BorderStyle.FixedSingle;
             txtTermID.Font = new Font("Segoe UI", 10F);
-            txtTermID.Location = new Point(679, 546);
+            txtTermID.Location = new Point(679, 572);
             txtTermID.Multiline = true;
             txtTermID.Name = "txtTermID";
-            txtTermID.Size = new Size(267, 64);
+            txtTermID.Size = new Size(267, 38);
             txtTermID.TabIndex = 28;
             // 
             // txtViolation
@@ -748,11 +747,11 @@ namespace PP2
             txtViolation.AcceptsReturn = true;
             txtViolation.BorderStyle = BorderStyle.FixedSingle;
             txtViolation.Font = new Font("Segoe UI", 10F);
-            txtViolation.Location = new Point(34, 609);
+            txtViolation.Location = new Point(34, 647);
             txtViolation.Multiline = true;
             txtViolation.Name = "txtViolation";
             txtViolation.ScrollBars = ScrollBars.Vertical;
-            txtViolation.Size = new Size(912, 156);
+            txtViolation.Size = new Size(912, 118);
             txtViolation.TabIndex = 30;
             // 
             // sanctionGuidance
@@ -769,7 +768,7 @@ namespace PP2
             // 
             txtInitialFacultySignature.BorderStyle = BorderStyle.FixedSingle;
             txtInitialFacultySignature.Font = new Font("Segoe UI", 10F);
-            txtInitialFacultySignature.Location = new Point(34, 1054);
+            txtInitialFacultySignature.Location = new Point(34, 1076);
             txtInitialFacultySignature.Multiline = true;
             txtInitialFacultySignature.Name = "txtInitialFacultySignature";
             txtInitialFacultySignature.Size = new Size(353, 51);
@@ -779,7 +778,7 @@ namespace PP2
             // 
             txtInitialFacultyName.BorderStyle = BorderStyle.FixedSingle;
             txtInitialFacultyName.Font = new Font("Segoe UI", 10F);
-            txtInitialFacultyName.Location = new Point(386, 1054);
+            txtInitialFacultyName.Location = new Point(386, 1076);
             txtInitialFacultyName.Multiline = true;
             txtInitialFacultyName.Name = "txtInitialFacultyName";
             txtInitialFacultyName.Size = new Size(280, 51);
@@ -789,7 +788,7 @@ namespace PP2
             // 
             txtInitialFacultyDate.BorderStyle = BorderStyle.FixedSingle;
             txtInitialFacultyDate.Font = new Font("Segoe UI", 10F);
-            txtInitialFacultyDate.Location = new Point(666, 1054);
+            txtInitialFacultyDate.Location = new Point(666, 1076);
             txtInitialFacultyDate.Multiline = true;
             txtInitialFacultyDate.Name = "txtInitialFacultyDate";
             txtInitialFacultyDate.Size = new Size(280, 51);
@@ -858,11 +857,74 @@ namespace PP2
             page2.Controls.Add(txtFollowupFacultyDate);
             page2.Controls.Add(page2FormCode);
             page2.Controls.Add(page2Footer);
-            page2.Controls.Add(textBox1);
             page2.Location = new Point(12, 12);
             page2.Name = "page2";
             page2.Size = new Size(980, 1100);
             page2.TabIndex = 0;
+            // 
+            // txtFollowupFacultyDateLabel
+            // 
+            txtFollowupFacultyDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtFollowupFacultyDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtFollowupFacultyDateLabel.Location = new Point(678, 950);
+            txtFollowupFacultyDateLabel.Name = "txtFollowupFacultyDateLabel";
+            txtFollowupFacultyDateLabel.Size = new Size(153, 21);
+            txtFollowupFacultyDateLabel.TabIndex = 20;
+            txtFollowupFacultyDateLabel.Text = "Date (yyyy-mm-dd)";
+            // 
+            // txtFollowupFacultyNameLabel
+            // 
+            txtFollowupFacultyNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtFollowupFacultyNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtFollowupFacultyNameLabel.Location = new Point(394, 951);
+            txtFollowupFacultyNameLabel.Name = "txtFollowupFacultyNameLabel";
+            txtFollowupFacultyNameLabel.Size = new Size(185, 21);
+            txtFollowupFacultyNameLabel.TabIndex = 18;
+            txtFollowupFacultyNameLabel.Text = "Name of Faculty Member";
+            // 
+            // txtFollowupFacultySignatureLabel
+            // 
+            txtFollowupFacultySignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtFollowupFacultySignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtFollowupFacultySignatureLabel.Location = new Point(40, 951);
+            txtFollowupFacultySignatureLabel.Name = "txtFollowupFacultySignatureLabel";
+            txtFollowupFacultySignatureLabel.Size = new Size(290, 21);
+            txtFollowupFacultySignatureLabel.TabIndex = 16;
+            txtFollowupFacultySignatureLabel.Text = "Signature of Faculty Member";
+            txtFollowupFacultySignatureLabel.Click += txtFollowupFacultySignatureLabel_Click;
+            // 
+            // txtStudentSignatureLabel
+            // 
+            txtStudentSignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtStudentSignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtStudentSignatureLabel.Location = new Point(34, 601);
+            txtStudentSignatureLabel.Name = "txtStudentSignatureLabel";
+            txtStudentSignatureLabel.Size = new Size(170, 21);
+            txtStudentSignatureLabel.TabIndex = 9;
+            txtStudentSignatureLabel.Text = "Signature of Student";
+            // 
+            // txtStudentDateLabel
+            // 
+            txtStudentDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtStudentDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtStudentDateLabel.Location = new Point(654, 601);
+            txtStudentDateLabel.Name = "txtStudentDateLabel";
+            txtStudentDateLabel.Size = new Size(268, 21);
+            txtStudentDateLabel.TabIndex = 11;
+            txtStudentDateLabel.Text = "Date (yyyy-mm-dd)";
+            // 
+            // stepTwo
+            // 
+            stepTwo.BackColor = Color.White;
+            stepTwo.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            stepTwo.ForeColor = Color.Black;
+            stepTwo.Location = new Point(28, 26);
+            stepTwo.Name = "stepTwo";
+            stepTwo.Padding = new Padding(8, 0, 0, 0);
+            stepTwo.Size = new Size(924, 32);
+            stepTwo.TabIndex = 0;
+            stepTwo.Text = "Step Two - To be completed by Student within seven (7) days of receipt";
+            stepTwo.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // studentInstructions
             // 
@@ -955,9 +1017,9 @@ namespace PP2
             // 
             txtMyTRUEmailLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtMyTRUEmailLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtMyTRUEmailLabel.Location = new Point(40, 543);
+            txtMyTRUEmailLabel.Location = new Point(37, 539);
             txtMyTRUEmailLabel.Name = "txtMyTRUEmailLabel";
-            txtMyTRUEmailLabel.Size = new Size(120, 21);
+            txtMyTRUEmailLabel.Size = new Size(120, 16);
             txtMyTRUEmailLabel.TabIndex = 7;
             txtMyTRUEmailLabel.Text = "MyTRU email*";
             // 
@@ -965,47 +1027,38 @@ namespace PP2
             // 
             txtMyTRUEmail.BorderStyle = BorderStyle.FixedSingle;
             txtMyTRUEmail.Font = new Font("Segoe UI", 10F);
-            txtMyTRUEmail.Location = new Point(34, 539);
+            txtMyTRUEmail.Location = new Point(34, 558);
             txtMyTRUEmail.Multiline = true;
             txtMyTRUEmail.Name = "txtMyTRUEmail";
-            txtMyTRUEmail.Size = new Size(490, 55);
+            txtMyTRUEmail.Size = new Size(481, 36);
             txtMyTRUEmail.TabIndex = 8;
             // 
-            // txtStudentSignatureLabel
+            // label1
             // 
-            txtStudentSignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtStudentSignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtStudentSignatureLabel.Location = new Point(40, 601);
-            txtStudentSignatureLabel.Name = "txtStudentSignatureLabel";
-            txtStudentSignatureLabel.Size = new Size(170, 21);
-            txtStudentSignatureLabel.TabIndex = 9;
-            txtStudentSignatureLabel.Text = "Signature of Student";
+            label1.BackColor = Color.Silver;
+            label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label1.ForeColor = Color.FromArgb(30, 35, 40);
+            label1.Location = new Point(521, 543);
+            label1.Name = "label1";
+            label1.Size = new Size(425, 51);
+            label1.TabIndex = 9;
+            label1.Text = "A copy of this documentation will be sent to\r\nthe student by the Recording Secretary for the\r\nAcademic integrity committee.";
             // 
             // txtStudentSignature
             // 
             txtStudentSignature.BorderStyle = BorderStyle.FixedSingle;
             txtStudentSignature.Font = new Font("Segoe UI", 10F);
-            txtStudentSignature.Location = new Point(34, 597);
+            txtStudentSignature.Location = new Point(34, 625);
             txtStudentSignature.Multiline = true;
             txtStudentSignature.Name = "txtStudentSignature";
             txtStudentSignature.Size = new Size(625, 63);
             txtStudentSignature.TabIndex = 10;
             // 
-            // txtStudentDateLabel
-            // 
-            txtStudentDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtStudentDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtStudentDateLabel.Location = new Point(671, 601);
-            txtStudentDateLabel.Name = "txtStudentDateLabel";
-            txtStudentDateLabel.Size = new Size(268, 21);
-            txtStudentDateLabel.TabIndex = 11;
-            txtStudentDateLabel.Text = "Date (yyyy-mm-dd)";
-            // 
             // txtStudentDate
             // 
             txtStudentDate.BorderStyle = BorderStyle.FixedSingle;
             txtStudentDate.Font = new Font("Segoe UI", 10F);
-            txtStudentDate.Location = new Point(657, 597);
+            txtStudentDate.Location = new Point(657, 625);
             txtStudentDate.Multiline = true;
             txtStudentDate.Name = "txtStudentDate";
             txtStudentDate.Size = new Size(289, 63);
@@ -1015,7 +1068,7 @@ namespace PP2
             // 
             emailNote.Font = new Font("Segoe UI", 10F);
             emailNote.ForeColor = Color.FromArgb(30, 35, 40);
-            emailNote.Location = new Point(34, 680);
+            emailNote.Location = new Point(34, 691);
             emailNote.Name = "emailNote";
             emailNote.Size = new Size(912, 38);
             emailNote.TabIndex = 13;
@@ -1045,65 +1098,34 @@ namespace PP2
             facultyFollowup.TabIndex = 15;
             facultyFollowup.Text = resources.GetString("facultyFollowup.Text");
             // 
-            // txtFollowupFacultySignatureLabel
-            // 
-            txtFollowupFacultySignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtFollowupFacultySignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtFollowupFacultySignatureLabel.Location = new Point(40, 951);
-            txtFollowupFacultySignatureLabel.Name = "txtFollowupFacultySignatureLabel";
-            txtFollowupFacultySignatureLabel.Size = new Size(290, 21);
-            txtFollowupFacultySignatureLabel.TabIndex = 16;
-            txtFollowupFacultySignatureLabel.Text = "Signature of Faculty Member";
-            txtFollowupFacultySignatureLabel.Click += txtFollowupFacultySignatureLabel_Click;
-            // 
             // txtFollowupFacultySignature
             // 
             txtFollowupFacultySignature.BorderStyle = BorderStyle.FixedSingle;
             txtFollowupFacultySignature.Font = new Font("Segoe UI", 10F);
-            txtFollowupFacultySignature.Location = new Point(34, 945);
+            txtFollowupFacultySignature.Location = new Point(34, 980);
             txtFollowupFacultySignature.Multiline = true;
             txtFollowupFacultySignature.Name = "txtFollowupFacultySignature";
-            txtFollowupFacultySignature.Size = new Size(358, 51);
+            txtFollowupFacultySignature.Size = new Size(349, 51);
             txtFollowupFacultySignature.TabIndex = 17;
-            // 
-            // txtFollowupFacultyNameLabel
-            // 
-            txtFollowupFacultyNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtFollowupFacultyNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtFollowupFacultyNameLabel.Location = new Point(394, 951);
-            txtFollowupFacultyNameLabel.Name = "txtFollowupFacultyNameLabel";
-            txtFollowupFacultyNameLabel.Size = new Size(185, 21);
-            txtFollowupFacultyNameLabel.TabIndex = 18;
-            txtFollowupFacultyNameLabel.Text = "Name of Faculty Member";
             // 
             // txtFollowupFacultyName
             // 
             txtFollowupFacultyName.BorderStyle = BorderStyle.FixedSingle;
             txtFollowupFacultyName.Font = new Font("Segoe UI", 10F);
-            txtFollowupFacultyName.Location = new Point(386, 945);
+            txtFollowupFacultyName.Location = new Point(386, 980);
             txtFollowupFacultyName.Multiline = true;
             txtFollowupFacultyName.Name = "txtFollowupFacultyName";
             txtFollowupFacultyName.Size = new Size(280, 51);
             txtFollowupFacultyName.TabIndex = 19;
             // 
-            // txtFollowupFacultyDateLabel
-            // 
-            txtFollowupFacultyDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtFollowupFacultyDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtFollowupFacultyDateLabel.Location = new Point(678, 950);
-            txtFollowupFacultyDateLabel.Name = "txtFollowupFacultyDateLabel";
-            txtFollowupFacultyDateLabel.Size = new Size(153, 21);
-            txtFollowupFacultyDateLabel.TabIndex = 20;
-            txtFollowupFacultyDateLabel.Text = "Date (yyyy-mm-dd)";
-            // 
             // txtFollowupFacultyDate
             // 
             txtFollowupFacultyDate.BorderStyle = BorderStyle.FixedSingle;
             txtFollowupFacultyDate.Font = new Font("Segoe UI", 10F);
-            txtFollowupFacultyDate.Location = new Point(657, 945);
+            txtFollowupFacultyDate.Location = new Point(668, 980);
             txtFollowupFacultyDate.Multiline = true;
             txtFollowupFacultyDate.Name = "txtFollowupFacultyDate";
-            txtFollowupFacultyDate.Size = new Size(289, 51);
+            txtFollowupFacultyDate.Size = new Size(278, 51);
             txtFollowupFacultyDate.TabIndex = 21;
             // 
             // page2FormCode
@@ -1177,6 +1199,98 @@ namespace PP2
             page3.Size = new Size(980, 1120);
             page3.TabIndex = 0;
             // 
+            // txtDeanCommentsLabel
+            // 
+            txtDeanCommentsLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtDeanCommentsLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtDeanCommentsLabel.Location = new Point(39, 933);
+            txtDeanCommentsLabel.Name = "txtDeanCommentsLabel";
+            txtDeanCommentsLabel.Size = new Size(117, 14);
+            txtDeanCommentsLabel.TabIndex = 18;
+            txtDeanCommentsLabel.Text = "Comments";
+            // 
+            // txtDeanExplanationLabel
+            // 
+            txtDeanExplanationLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtDeanExplanationLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtDeanExplanationLabel.Location = new Point(462, 852);
+            txtDeanExplanationLabel.Name = "txtDeanExplanationLabel";
+            txtDeanExplanationLabel.Size = new Size(233, 13);
+            txtDeanExplanationLabel.TabIndex = 16;
+            txtDeanExplanationLabel.Text = "If you have checked No, please explain.";
+            // 
+            // label4
+            // 
+            label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label4.ForeColor = Color.FromArgb(30, 35, 40);
+            label4.Location = new Point(678, 1021);
+            label4.Name = "label4";
+            label4.Size = new Size(152, 17);
+            label4.TabIndex = 11;
+            label4.Text = "Date (yyyy-mm-dd)";
+            // 
+            // txtChairDateLabel
+            // 
+            txtChairDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtChairDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtChairDateLabel.Location = new Point(672, 464);
+            txtChairDateLabel.Name = "txtChairDateLabel";
+            txtChairDateLabel.Size = new Size(152, 21);
+            txtChairDateLabel.TabIndex = 11;
+            txtChairDateLabel.Text = "Date (yyyy-mm-dd)";
+            // 
+            // label3
+            // 
+            label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label3.ForeColor = Color.FromArgb(30, 35, 40);
+            label3.Location = new Point(386, 1021);
+            label3.Name = "label3";
+            label3.Size = new Size(174, 16);
+            label3.TabIndex = 9;
+            label3.Text = "Name of Dean";
+            // 
+            // txtChairNameLabel
+            // 
+            txtChairNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtChairNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtChairNameLabel.Location = new Point(380, 464);
+            txtChairNameLabel.Name = "txtChairNameLabel";
+            txtChairNameLabel.Size = new Size(174, 21);
+            txtChairNameLabel.TabIndex = 9;
+            txtChairNameLabel.Text = "Name of Department Chair";
+            // 
+            // label2
+            // 
+            label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label2.ForeColor = Color.FromArgb(30, 35, 40);
+            label2.Location = new Point(39, 1021);
+            label2.Name = "label2";
+            label2.Size = new Size(235, 15);
+            label2.TabIndex = 7;
+            label2.Text = "Signature of Dean";
+            label2.Click += txtChairSignatureLabel_Click;
+            // 
+            // txtChairSignatureLabel
+            // 
+            txtChairSignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtChairSignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtChairSignatureLabel.Location = new Point(33, 464);
+            txtChairSignatureLabel.Name = "txtChairSignatureLabel";
+            txtChairSignatureLabel.Size = new Size(235, 21);
+            txtChairSignatureLabel.TabIndex = 7;
+            txtChairSignatureLabel.Text = "Signature of Department Chair";
+            txtChairSignatureLabel.Click += txtChairSignatureLabel_Click;
+            // 
+            // txtChairCommentsLabel
+            // 
+            txtChairCommentsLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtChairCommentsLabel.ForeColor = Color.FromArgb(30, 35, 40);
+            txtChairCommentsLabel.Location = new Point(34, 311);
+            txtChairCommentsLabel.Name = "txtChairCommentsLabel";
+            txtChairCommentsLabel.Size = new Size(132, 20);
+            txtChairCommentsLabel.TabIndex = 5;
+            txtChairCommentsLabel.Text = "Comments";
+            // 
             // stepFour
             // 
             stepFour.BackColor = Color.White;
@@ -1241,7 +1355,7 @@ namespace PP2
             // 
             txtChairExplanationLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             txtChairExplanationLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtChairExplanationLabel.Location = new Point(460, 257);
+            txtChairExplanationLabel.Location = new Point(455, 229);
             txtChairExplanationLabel.Name = "txtChairExplanationLabel";
             txtChairExplanationLabel.Size = new Size(235, 21);
             txtChairExplanationLabel.TabIndex = 3;
@@ -1259,84 +1373,73 @@ namespace PP2
             txtChairExplanation.Size = new Size(462, 55);
             txtChairExplanation.TabIndex = 4;
             // 
-            // txtChairCommentsLabel
-            // 
-            txtChairCommentsLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtChairCommentsLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtChairCommentsLabel.Location = new Point(39, 318);
-            txtChairCommentsLabel.Name = "txtChairCommentsLabel";
-            txtChairCommentsLabel.Size = new Size(277, 21);
-            txtChairCommentsLabel.TabIndex = 5;
-            txtChairCommentsLabel.Text = "Comments";
-            // 
             // txtChairComments
             // 
             txtChairComments.AcceptsReturn = true;
             txtChairComments.BorderStyle = BorderStyle.FixedSingle;
             txtChairComments.Font = new Font("Segoe UI", 10F);
-            txtChairComments.Location = new Point(34, 314);
+            txtChairComments.Location = new Point(34, 334);
             txtChairComments.Multiline = true;
             txtChairComments.Name = "txtChairComments";
             txtChairComments.ScrollBars = ScrollBars.Vertical;
-            txtChairComments.Size = new Size(883, 150);
+            txtChairComments.Size = new Size(883, 130);
             txtChairComments.TabIndex = 6;
             // 
-            // txtChairSignatureLabel
+            // textBox4
             // 
-            txtChairSignatureLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtChairSignatureLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtChairSignatureLabel.Location = new Point(39, 474);
-            txtChairSignatureLabel.Name = "txtChairSignatureLabel";
-            txtChairSignatureLabel.Size = new Size(235, 21);
-            txtChairSignatureLabel.TabIndex = 7;
-            txtChairSignatureLabel.Text = "Signature of Department Chair";
-            txtChairSignatureLabel.Click += txtChairSignatureLabel_Click;
+            textBox4.BorderStyle = BorderStyle.FixedSingle;
+            textBox4.Font = new Font("Segoe UI", 10F);
+            textBox4.Location = new Point(34, 1040);
+            textBox4.Multiline = true;
+            textBox4.Name = "textBox4";
+            textBox4.Size = new Size(346, 53);
+            textBox4.TabIndex = 8;
             // 
             // txtChairSignature
             // 
             txtChairSignature.BorderStyle = BorderStyle.FixedSingle;
             txtChairSignature.Font = new Font("Segoe UI", 10F);
-            txtChairSignature.Location = new Point(34, 470);
+            txtChairSignature.Location = new Point(34, 488);
             txtChairSignature.Multiline = true;
             txtChairSignature.Name = "txtChairSignature";
             txtChairSignature.Size = new Size(346, 53);
             txtChairSignature.TabIndex = 8;
             // 
-            // txtChairNameLabel
+            // textBox3
             // 
-            txtChairNameLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtChairNameLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtChairNameLabel.Location = new Point(386, 474);
-            txtChairNameLabel.Name = "txtChairNameLabel";
-            txtChairNameLabel.Size = new Size(174, 21);
-            txtChairNameLabel.TabIndex = 9;
-            txtChairNameLabel.Text = "Name of Department Chair";
+            textBox3.BorderStyle = BorderStyle.FixedSingle;
+            textBox3.Font = new Font("Segoe UI", 10F);
+            textBox3.Location = new Point(380, 1040);
+            textBox3.Multiline = true;
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(286, 53);
+            textBox3.TabIndex = 10;
             // 
             // txtChairName
             // 
             txtChairName.BorderStyle = BorderStyle.FixedSingle;
             txtChairName.Font = new Font("Segoe UI", 10F);
-            txtChairName.Location = new Point(380, 470);
+            txtChairName.Location = new Point(380, 488);
             txtChairName.Multiline = true;
             txtChairName.Name = "txtChairName";
             txtChairName.Size = new Size(286, 53);
             txtChairName.TabIndex = 10;
             // 
-            // txtChairDateLabel
+            // textBox2
             // 
-            txtChairDateLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtChairDateLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtChairDateLabel.Location = new Point(678, 474);
-            txtChairDateLabel.Name = "txtChairDateLabel";
-            txtChairDateLabel.Size = new Size(152, 21);
-            txtChairDateLabel.TabIndex = 11;
-            txtChairDateLabel.Text = "Date (yyyy-mm-dd)";
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
+            textBox2.Font = new Font("Segoe UI", 10F);
+            textBox2.Location = new Point(660, 1040);
+            textBox2.Multiline = true;
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(257, 53);
+            textBox2.TabIndex = 12;
             // 
             // txtChairDate
             // 
             txtChairDate.BorderStyle = BorderStyle.FixedSingle;
             txtChairDate.Font = new Font("Segoe UI", 10F);
-            txtChairDate.Location = new Point(660, 470);
+            txtChairDate.Location = new Point(660, 488);
             txtChairDate.Multiline = true;
             txtChairDate.Name = "txtChairDate";
             txtChairDate.Size = new Size(257, 53);
@@ -1402,57 +1505,37 @@ namespace PP2
             grpDeanAgreementNo.TabIndex = 2;
             grpDeanAgreementNo.Text = "No";
             // 
-            // txtDeanExplanationLabel
-            // 
-            txtDeanExplanationLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtDeanExplanationLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtDeanExplanationLabel.Location = new Point(462, 852);
-            txtDeanExplanationLabel.Name = "txtDeanExplanationLabel";
-            txtDeanExplanationLabel.Size = new Size(233, 21);
-            txtDeanExplanationLabel.TabIndex = 16;
-            txtDeanExplanationLabel.Text = "If you have checked No, please explain.";
-            // 
             // txtDeanExplanation
             // 
             txtDeanExplanation.AcceptsReturn = true;
             txtDeanExplanation.BorderStyle = BorderStyle.FixedSingle;
             txtDeanExplanation.Font = new Font("Segoe UI", 10F);
-            txtDeanExplanation.Location = new Point(460, 849);
+            txtDeanExplanation.Location = new Point(460, 870);
             txtDeanExplanation.Multiline = true;
             txtDeanExplanation.Name = "txtDeanExplanation";
             txtDeanExplanation.ScrollBars = ScrollBars.Vertical;
-            txtDeanExplanation.Size = new Size(457, 78);
+            txtDeanExplanation.Size = new Size(457, 57);
             txtDeanExplanation.TabIndex = 17;
-            // 
-            // txtDeanCommentsLabel
-            // 
-            txtDeanCommentsLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            txtDeanCommentsLabel.ForeColor = Color.FromArgb(30, 35, 40);
-            txtDeanCommentsLabel.Location = new Point(39, 933);
-            txtDeanCommentsLabel.Name = "txtDeanCommentsLabel";
-            txtDeanCommentsLabel.Size = new Size(117, 21);
-            txtDeanCommentsLabel.TabIndex = 18;
-            txtDeanCommentsLabel.Text = "Comments";
             // 
             // txtDeanComments
             // 
             txtDeanComments.AcceptsReturn = true;
             txtDeanComments.BorderStyle = BorderStyle.FixedSingle;
             txtDeanComments.Font = new Font("Segoe UI", 10F);
-            txtDeanComments.Location = new Point(34, 929);
+            txtDeanComments.Location = new Point(34, 950);
             txtDeanComments.Multiline = true;
             txtDeanComments.Name = "txtDeanComments";
             txtDeanComments.ScrollBars = ScrollBars.Vertical;
-            txtDeanComments.Size = new Size(883, 82);
+            txtDeanComments.Size = new Size(883, 61);
             txtDeanComments.TabIndex = 19;
             // 
             // page3FormCode
             // 
             page3FormCode.Font = new Font("Segoe UI", 9F);
             page3FormCode.ForeColor = Color.FromArgb(30, 35, 40);
-            page3FormCode.Location = new Point(28, 1071);
+            page3FormCode.Location = new Point(893, 1094);
             page3FormCode.Name = "page3FormCode";
-            page3FormCode.Size = new Size(924, 20);
+            page3FormCode.Size = new Size(74, 20);
             page3FormCode.TabIndex = 26;
             page3FormCode.Text = "FSD21001";
             page3FormCode.TextAlign = ContentAlignment.MiddleRight;
@@ -1605,102 +1688,6 @@ namespace PP2
             page5Footer.TabIndex = 3;
             page5Footer.Text = "PAGE 5 of 5";
             page5Footer.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // stepTwo
-            // 
-            stepTwo.BackColor = Color.White;
-            stepTwo.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            stepTwo.ForeColor = Color.Black;
-            stepTwo.Location = new Point(28, 26);
-            stepTwo.Name = "stepTwo";
-            stepTwo.Padding = new Padding(8, 0, 0, 0);
-            stepTwo.Size = new Size(924, 32);
-            stepTwo.TabIndex = 0;
-            stepTwo.Text = "Step Two - To be completed by Student within seven (7) days of receipt";
-            stepTwo.TextAlign = ContentAlignment.MiddleLeft;
-            // 
-            // textBox1
-            // 
-            textBox1.BackColor = SystemColors.ScrollBar;
-            textBox1.BorderStyle = BorderStyle.FixedSingle;
-            textBox1.Font = new Font("Segoe UI", 10F);
-            textBox1.Location = new Point(521, 539);
-            textBox1.Multiline = true;
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(425, 55);
-            textBox1.TabIndex = 8;
-            // 
-            // label1
-            // 
-            label1.BackColor = Color.Silver;
-            label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label1.ForeColor = Color.FromArgb(30, 35, 40);
-            label1.Location = new Point(530, 543);
-            label1.Name = "label1";
-            label1.Size = new Size(392, 51);
-            label1.TabIndex = 9;
-            label1.Text = "A copy of this documentation will be sent to\r\nthe student by the Recording Secretary for the\r\nAcademic integrity committee.";
-            // 
-            // textBox2
-            // 
-            textBox2.BorderStyle = BorderStyle.FixedSingle;
-            textBox2.Font = new Font("Segoe UI", 10F);
-            textBox2.Location = new Point(660, 1014);
-            textBox2.Multiline = true;
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(257, 53);
-            textBox2.TabIndex = 12;
-            // 
-            // textBox3
-            // 
-            textBox3.BorderStyle = BorderStyle.FixedSingle;
-            textBox3.Font = new Font("Segoe UI", 10F);
-            textBox3.Location = new Point(380, 1014);
-            textBox3.Multiline = true;
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(286, 53);
-            textBox3.TabIndex = 10;
-            // 
-            // textBox4
-            // 
-            textBox4.BorderStyle = BorderStyle.FixedSingle;
-            textBox4.Font = new Font("Segoe UI", 10F);
-            textBox4.Location = new Point(34, 1014);
-            textBox4.Multiline = true;
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(346, 53);
-            textBox4.TabIndex = 8;
-            // 
-            // label2
-            // 
-            label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label2.ForeColor = Color.FromArgb(30, 35, 40);
-            label2.Location = new Point(39, 1021);
-            label2.Name = "label2";
-            label2.Size = new Size(235, 21);
-            label2.TabIndex = 7;
-            label2.Text = "Signature of Dean";
-            label2.Click += txtChairSignatureLabel_Click;
-            // 
-            // label3
-            // 
-            label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label3.ForeColor = Color.FromArgb(30, 35, 40);
-            label3.Location = new Point(386, 1021);
-            label3.Name = "label3";
-            label3.Size = new Size(174, 21);
-            label3.TabIndex = 9;
-            label3.Text = "Name of Dean";
-            // 
-            // label4
-            // 
-            label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label4.ForeColor = Color.FromArgb(30, 35, 40);
-            label4.Location = new Point(678, 1021);
-            label4.Name = "label4";
-            label4.Size = new Size(152, 21);
-            label4.TabIndex = 11;
-            label4.Text = "Date (yyyy-mm-dd)";
             // 
             // Form1
             // 

@@ -120,29 +120,6 @@
   <metadata name="policyTitle.GenerateMember" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>False</value>
   </metadata>
-  <data name="facultyInstructions.Text" xml:space="preserve">
-    <value>Faculty Member:
-1. Complete the form below. Include only one student assignment or case in each form.
-2. Provide comments and evidence highlighting the violation of ED 5-0. Submissions will not be accepted without evidence.
-3. Sign the form. Do not make changes after signing.
-4. Save as &lt;studentlastname_coursenumber_month_year.pdf&gt;.
-5. Attach the form and evidence to an email to the student, or meet the student in person.</value>
-  </data>
-  <data name="sanctionGuidance.Text" xml:space="preserve">
-    <value>Recommendations for sanction.
-Typical sanctions include reprimand, reduction of grade by a specific percentaeg, zero for assignment/exam, remedial sanctions(such as resubmission, etc.) failure of cousrse, and suspension. Please note that decisions
-on cases are made by the Academic Integrity Committee. Please provide evidence on Page 4 ifyou are
-recommending a specific sanction and this will be taken into consideration by the committee. 
-
-When contacting the student to arrange a meeting to discuss this alleged violation, please ensure the student is 
-advised of the following: (please check these boxes when completed).
-
-The student is advised that they may bring a support person to the meeting between the student and instructor
-at which the Case Report Form and all evidence will be reviewd by and presented to the student.
-
-The student is advised that they may submit a written statement to the Academic Integrity Committee by email 
-to aic@tru.ca.</value>
-  </data>
   <data name="studentInstructions.Text" xml:space="preserve">
     <value>1.Read your case and evidence from the Faculty Member.
 2. Please answer the following question by checking either “Yes” or “No.”
@@ -175,6 +152,29 @@ after you sign it.
 3. Save this form to your computer.
 4. Forward this form to the Department Chair with a copy of the evidence, such as assignment or work in question
 (PDF is preferred, but not necessary) within seven (7) days.</value>
+  </data>
+  <data name="facultyInstructions.Text" xml:space="preserve">
+    <value>Faculty Member:
+1. Complete the form below. Include only one student assignment or case in each form.
+2. Provide comments and evidence highlighting the violation of ED 5-0. Submissions will not be accepted without evidence.
+3. Sign the form. Do not make changes after signing.
+4. Save as &lt;studentlastname_coursenumber_month_year.pdf&gt;.
+5. Attach the form and evidence to an email to the student, or meet the student in person.</value>
+  </data>
+  <data name="sanctionGuidance.Text" xml:space="preserve">
+    <value>Recommendations for sanction.
+Typical sanctions include reprimand, reduction of grade by a specific percentaeg, zero for assignment/exam, remedial sanctions(such as resubmission, etc.) failure of cousrse, and suspension. Please note that decisions
+on cases are made by the Academic Integrity Committee. Please provide evidence on Page 4 ifyou are
+recommending a specific sanction and this will be taken into consideration by the committee. 
+
+When contacting the student to arrange a meeting to discuss this alleged violation, please ensure the student is 
+advised of the following: (please check these boxes when completed).
+
+The student is advised that they may bring a support person to the meeting between the student and instructor
+at which the Case Report Form and all evidence will be reviewd by and presented to the student.
+
+The student is advised that they may submit a written statement to the Academic Integrity Committee by email 
+to aic@tru.ca.</value>
   </data>
   <data name="chairInstructions.Text" xml:space="preserve">
     <value>All cases in which the Academic Integrity Policy is alleged to have been breached shall be reviewed by the Department Chair.
